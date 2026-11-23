@@ -43,9 +43,9 @@ export const CirculationLogEventActions = ({
 
   const hasLoanDetails =
     getHasLoanDetails(objectType, userId, items) && stripes.hasPerm('ui-users.loans.view');
-  // For the "Anonymized" action, do not show user details. If more than
-  // one such type of action needs this exception in the future, consider
-  // a more general solution.
+  // Hiding user details targets the "Anonymized" action explicitly. If
+  // more than one such type of action needs this exception in the future,
+  // consider a more general solution.
   const hasUserDetails =
     getHasUserDetails(objectType, userId) && actionType !== REQUEST_ACTIONS.ANONYMIZED_REQUEST && stripes.hasPerm('ui-users.view');
   const hasFeeDetails =
