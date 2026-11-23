@@ -1,7 +1,6 @@
 import React, { useCallback } from 'react';
 import PropTypes from 'prop-types';
 import { FormattedMessage, useIntl } from 'react-intl';
-import { REQUEST_ACTIONS } from '../constants';
 
 import {
   useStripes,
@@ -12,6 +11,10 @@ import {
   DropdownMenu,
   IconButton,
 } from '@folio/stripes/components';
+
+import {
+  REQUEST_ACTIONS
+} from '../constants';
 
 import {
   getHasLoanDetails,
